@@ -1,3 +1,4 @@
 # Changelog
 
 - 2026-02-15: bump dependency versions
+- 2026-02-18: improve error handling in deploy script
