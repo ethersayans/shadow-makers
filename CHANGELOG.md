@@ -3,3 +3,4 @@
 - 2026-02-15: bump dependency versions
 - 2026-02-18: improve error handling in deploy script
 - 2026-03-25: reduce contract size
+- 2026-03-25: add pinata upload helper
