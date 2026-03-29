@@ -6,3 +6,4 @@
 - 2026-03-25: add pinata upload helper
 - 2026-03-26: add batch mint support
 - 2026-03-28: add .env.example
+- 2026-03-29: add .env.example
