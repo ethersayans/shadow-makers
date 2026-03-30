@@ -7,3 +7,4 @@
 - 2026-03-26: add batch mint support
 - 2026-03-28: add .env.example
 - 2026-03-29: add .env.example
+- 2026-03-30: add batch mint support
